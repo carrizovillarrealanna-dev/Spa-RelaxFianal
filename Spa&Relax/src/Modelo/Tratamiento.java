@@ -6,6 +6,7 @@
 package Modelo;
 
 import java.time.LocalDateTime;
+import java.util.List;
 
 /**
  *
@@ -16,18 +17,24 @@ public class Tratamiento {
     private int codTratamiento;
     private String nombre;
     private String tipo;
+    private String detalle;  
     private int duracion;
     private double costo;
-    private boolean activo;
+    private boolean activo; 
+    private List<Producto> productos;
 
-    public Tratamiento(int codTratamiento, String nombre, String tipo, int duracion, double costo, boolean activo) {
+    public Tratamiento(int codTratamiento, String nombre, String tipo,String detalle,  int duracion, double costo, boolean activo, List<Producto> productos) {
         this.codTratamiento = codTratamiento;
         this.nombre = nombre;
         this.tipo = tipo;
+        this.detalle = detalle; 
         this.duracion = duracion;
         this.costo = costo;
         this.activo = activo;
+        this.productos = productos;
     }
+
+    
 
     public int getCodTratamiento() {
         return codTratamiento;
@@ -75,6 +82,22 @@ public class Tratamiento {
 
     public void setActivo(boolean activo) {
         this.activo = activo;
+    }
+
+    public List<Producto> getProductos() {
+        return productos;
+    }
+
+    public void setProductos(List<Producto> productos) {
+        this.productos = productos;
+    }
+
+    public String getDetalle() {
+        return detalle;
+    }
+
+    public void setDetalle(String detalle) {
+        this.detalle = detalle;
     }
 
 }
