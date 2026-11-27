@@ -5,6 +5,9 @@
  */
 package spa.relax;
 
+import Modelo.Conexion;
+import java.sql.Connection;
+
 /**
  *
  * @author carri
@@ -15,7 +18,12 @@ public class SpaRelax {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-    //   prueba 
+Conexion con = new Conexion();
+    Connection conexion = con.conectar();
+
+    if (conexion != null) {
+        System.out.println("conectado");
     }
     
+}
 }
