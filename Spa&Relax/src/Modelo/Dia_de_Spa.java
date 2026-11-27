@@ -1,0 +1,80 @@
+/*
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+package Modelo;
+
+import java.time.LocalDateTime;
+
+/**
+ *
+ * @author carri
+ */
+public class Dia_de_Spa {
+    private  int CodPack ; 
+    private LocalDateTime fechaHora; 
+    private String preferencias ;
+    private Cliente cliente; 
+    private boolean estado ;
+    private double monto; 
+        public Dia_de_Spa(int CodPack, LocalDateTime fechaHora, String preferencias, Cliente cliente, boolean estado, double monto) {
+        this.CodPack = CodPack;
+        this.fechaHora = fechaHora;
+        this.preferencias = preferencias;
+        this.cliente = cliente;
+        this.estado = estado;
+        this.monto = monto;
+    }
+
+    public int getCodPack() {
+        return CodPack;
+    }
+
+    public void setCodPack(int CodPack) {
+        this.CodPack = CodPack;
+    }
+
+    public LocalDateTime getFechaHora() {
+        return fechaHora;
+    }
+
+    public void setFechaHora(LocalDateTime fechaHora) {
+        this.fechaHora = fechaHora;
+    }
+
+    public String getPreferencias() {
+        return preferencias;
+    }
+
+    public void setPreferencias(String preferencias) {
+        this.preferencias = preferencias;
+    }
+
+    public Cliente getCliente() {
+        return cliente;
+    }
+
+    public void setCliente(Cliente cliente) {
+        this.cliente = cliente;
+    }
+
+    public boolean isEstado() {
+        return estado;
+    }
+
+    public void setEstado(boolean estado) {
+        this.estado = estado;
+    }
+
+    public double getMonto() {
+        return monto;
+    }
+
+    public void setMonto(double monto) {
+        this.monto = monto;
+    }
+
+
+    
+}

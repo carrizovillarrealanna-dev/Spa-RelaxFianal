@@ -21,7 +21,7 @@ public class Sesion {
     private Masajista matricula; 
   
 
-    public Sesion(int codSesion, LocalDateTime fechaHoraI, LocalDateTime fechaHoraF, Dia_de_Spa dia_De_Spa, boolean estado, Tratamiento tratamineto, Masajista matricula, ) {
+    public Sesion(int codSesion, LocalDateTime fechaHoraI, LocalDateTime fechaHoraF, Dia_de_Spa dia_De_Spa, boolean estado, Tratamiento tratamineto, Masajista matricula) {
         this.codSesion = codSesion;
         this.fechaHoraI = fechaHoraI;
         this.fechaHoraF = fechaHoraF;
