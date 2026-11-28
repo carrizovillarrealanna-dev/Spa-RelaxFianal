@@ -6,30 +6,33 @@
 package Modelo;
 
 import java.time.LocalDateTime;
+import java.util.List;
 
 /**
  *
  * @author carri
  */
 public class Sesion {
-    private int codSesion; 
-    private LocalDateTime fechaHoraI; 
-    private LocalDateTime fechaHoraF; 
-    private Dia_de_Spa dia_De_Spa; 
-    private boolean estado; 
-    private Tratamiento tratamineto ; 
-    private Masajista matricula; 
-  
-
-    public Sesion(int codSesion, LocalDateTime fechaHoraI, LocalDateTime fechaHoraF, Dia_de_Spa dia_De_Spa, boolean estado, Tratamiento tratamineto, Masajista matricula) {
+   private int codSesion;
+private LocalDateTime fechaHoraI;
+private LocalDateTime fechaHoraF;
+private Dia_de_Spa dia_De_Spa;
+private boolean estado;
+    private Tratamiento tratamiento ; 
+    private Masajista matricula;
+    private Consultorio consultorio; 
+   private List<Instalacion> instalaciones;  
+   
+     public Sesion(int codSesion, LocalDateTime fechaHoraI, LocalDateTime fechaHoraF, Dia_de_Spa dia_De_Spa, boolean estado, Tratamiento tratamiento, Masajista matricula, Consultorio consultorio, List<Instalacion> instalaciones) {
         this.codSesion = codSesion;
         this.fechaHoraI = fechaHoraI;
         this.fechaHoraF = fechaHoraF;
         this.dia_De_Spa = dia_De_Spa;
         this.estado = estado;
-        this.tratamineto = tratamineto;
+        this.tratamiento = tratamiento;
         this.matricula = matricula;
-  
+        this.consultorio = consultorio;
+        this.instalaciones = instalaciones;
     }
 
     public int getCodSesion() {
@@ -72,12 +75,12 @@ public class Sesion {
         this.estado = estado;
     }
 
-    public Tratamiento getTratamineto() {
-        return tratamineto;
+    public Tratamiento getTratamiento() {
+        return tratamiento;
     }
 
-    public void setTratamineto(Tratamiento tratamineto) {
-        this.tratamineto = tratamineto;
+    public void setTratamiento(Tratamiento tratamiento) {
+        this.tratamiento = tratamiento;
     }
 
     public Masajista getMatricula() {
@@ -88,6 +91,26 @@ public class Sesion {
         this.matricula = matricula;
     }
 
-        
+    public Consultorio getConsultorio() {
+        return consultorio;
+    }
+
+    public void setConsultorio(Consultorio consultorio) {
+        this.consultorio = consultorio;
+    }
+
+    public List<Instalacion> getIntalaciones() {
+        return instalaciones;
+    }
+
+    public void setIntalaciones(List<Instalacion> intalaciones) {
+        this.instalaciones = intalaciones;
+    }
+  
+
+
+ 
     
-}
+    
+
+} 
