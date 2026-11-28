@@ -19,18 +19,18 @@ private LocalDateTime fechaHoraF;
 private Dia_de_Spa dia_De_Spa;
 private boolean estado;
     private Tratamiento tratamiento ; 
-    private Masajista matricula;
+    private Masajista masajista;
     private Consultorio consultorio; 
    private List<Instalacion> instalaciones;  
    
-     public Sesion(int codSesion, LocalDateTime fechaHoraI, LocalDateTime fechaHoraF, Dia_de_Spa dia_De_Spa, boolean estado, Tratamiento tratamiento, Masajista matricula, Consultorio consultorio, List<Instalacion> instalaciones) {
+     public Sesion(int codSesion, LocalDateTime fechaHoraI, LocalDateTime fechaHoraF, Dia_de_Spa dia_De_Spa, boolean estado, Tratamiento tratamiento, Masajista masajista, Consultorio consultorio, List<Instalacion> instalaciones) {
         this.codSesion = codSesion;
         this.fechaHoraI = fechaHoraI;
         this.fechaHoraF = fechaHoraF;
         this.dia_De_Spa = dia_De_Spa;
         this.estado = estado;
         this.tratamiento = tratamiento;
-        this.matricula = matricula;
+        this.masajista = masajista;
         this.consultorio = consultorio;
         this.instalaciones = instalaciones;
     }
@@ -83,13 +83,23 @@ private boolean estado;
         this.tratamiento = tratamiento;
     }
 
-    public Masajista getMatricula() {
-        return matricula;
+    public Masajista getMasajista() {
+        return masajista;
     }
 
-    public void setMatricula(Masajista matricula) {
-        this.matricula = matricula;
+    public void setMasajista(Masajista masajista) {
+        this.masajista = masajista;
     }
+
+    public List<Instalacion> getInstalaciones() {
+        return instalaciones;
+    }
+
+    public void setInstalaciones(List<Instalacion> instalaciones) {
+        this.instalaciones = instalaciones;
+    }
+
+  
 
     public Consultorio getConsultorio() {
         return consultorio;
@@ -99,13 +109,6 @@ private boolean estado;
         this.consultorio = consultorio;
     }
 
-    public List<Instalacion> getIntalaciones() {
-        return instalaciones;
-    }
-
-    public void setIntalaciones(List<Instalacion> intalaciones) {
-        this.instalaciones = intalaciones;
-    }
   
 
 
