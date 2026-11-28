@@ -6,33 +6,38 @@
 package Modelo;
 
 import java.time.LocalDateTime;
+import java.util.List;
 
 /**
  *
  * @author carri
  */
 public class Dia_de_Spa {
-    private  int CodPack ; 
-    private LocalDateTime fechaHora; 
-    private String preferencias ;
-    private Cliente cliente; 
-    private boolean estado ;
-    private double monto; 
-        public Dia_de_Spa(int CodPack, LocalDateTime fechaHora, String preferencias, Cliente cliente, boolean estado, double monto) {
-        this.CodPack = CodPack;
+
+    private int codPack;
+    private LocalDateTime fechaHora;
+    private String preferencias;
+    private Cliente cliente;
+    private boolean estado;
+    private double monto;
+    private List<Sesion> sesiones;
+
+    public Dia_de_Spa(int codPack, LocalDateTime fechaHora, String preferencias, Cliente cliente, boolean estado, double monto, List<Sesion> sesiones) {
+        this.codPack = codPack;
         this.fechaHora = fechaHora;
         this.preferencias = preferencias;
         this.cliente = cliente;
         this.estado = estado;
         this.monto = monto;
+        this.sesiones = sesiones;
     }
 
     public int getCodPack() {
-        return CodPack;
+        return codPack;
     }
 
     public void setCodPack(int CodPack) {
-        this.CodPack = CodPack;
+        this.codPack = CodPack;
     }
 
     public LocalDateTime getFechaHora() {
@@ -75,6 +80,12 @@ public class Dia_de_Spa {
         this.monto = monto;
     }
 
+    public List<Sesion> getSesiones() {
+        return sesiones;
+    }
 
-    
+    public void setSesiones(List<Sesion> sesiones) {
+        this.sesiones = sesiones;
+    }
+
 }
