@@ -9,7 +9,7 @@ package Modelo;
  *
  * @author carri
  */
-class Consultorio {
+public  class Consultorio {
     private int nroConsul; 
     private String  usos; 
     private String equipamiento; 
